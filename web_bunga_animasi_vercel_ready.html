@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bunga Buat Kamu</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(to bottom, #0f172a, #1e293b);
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .flower {
+      position: relative;
+      width: 220px;
+      height: 220px;
+    }
+
+    .petal {
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      background: #ff4da6;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform-origin: center;
+      box-shadow: 0 0 20px rgba(255, 77, 166, 0.6);
+      animation: bloom 2s ease forwards;
+    }
+
+    .petal:nth-child(1) {
+      transform: translate(-50%, -50%) rotate(0deg) translateY(-55px);
+    }
+
+    .petal:nth-child(2) {
+      transform: translate(-50%, -50%) rotate(45deg) translateY(-55px);
+    }
+
+    .petal:nth-child(3) {
+      transform: translate(-50%, -50%) rotate(90deg) translateY(-55px);
+    }
+
+    .petal:nth-child(4) {
+      transform: translate(-50%, -50%) rotate(135deg) translateY(-55px);
+    }
+
+    .petal:nth-child(5) {
+      transform: translate(-50%, -50%) rotate(180deg) translateY(-55px);
+    }
+
+    .petal:nth-child(6) {
+      transform: translate(-50%, -50%) rotate(225deg) translateY(-55px);
+    }
+
+    .petal:nth-child(7) {
+      transform: translate(-50%, -50%) rotate(270deg) translateY(-55px);
+    }
+
+    .petal:nth-child(8) {
+      transform: translate(-50%, -50%) rotate(315deg) translateY(-55px);
+    }
+
+    .center {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      background: gold;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+      z-index: 2;
+    }
+
+    .stem {
+      width: 14px;
+      height: 220px;
+      background: #22c55e;
+      border-radius: 20px;
+      margin-top: -10px;
+    }
+
+    .leaf {
+      position: absolute;
+      width: 70px;
+      height: 35px;
+      background: #16a34a;
+      border-radius: 70px 0;
+      top: 300px;
+    }
+
+    .leaf.left {
+      left: -40px;
+      transform: rotate(-35deg);
+    }
+
+    .leaf.right {
+      right: -40px;
+      transform: scaleX(-1) rotate(-35deg);
+    }
+
+    h1 {
+      position: absolute;
+      bottom: -90px;
+      color: white;
+      font-size: 24px;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    @keyframes bloom {
+      from {
+        scale: 0;
+        opacity: 0;
+      }
+
+      to {
+        scale: 1;
+        opacity: 1;
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="flower">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="center"></div>
+    </div>
+
+    <div class="stem"></div>
+
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+
+    <h1>ini bunga buat kamu 🌸</h1>
+  </div>
+
+</body>
+</html>
